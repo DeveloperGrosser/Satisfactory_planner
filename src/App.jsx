@@ -101,7 +101,7 @@ function App() {
 
           {showResults && results && (
             <div className="panel panel-results">
-              <ProductionResults results={results} recipeOverrides={recipeOverrides} onSetRecipe={setRecipeOverride} onRecalculate={handleCalculate} />
+              <ProductionResults results={results} />
             </div>
           )}
         </div>
